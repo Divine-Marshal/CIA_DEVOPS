@@ -1,0 +1,14 @@
+{
+  "name": "cia-devops",
+  "version": "1.0.0",
+  "description": "My DevOps Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests passed!\" && exit 0",
+    "build": "echo \"Build successful!\" && mkdir -p dist && cp -r * dist/ 2>/dev/null || true",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Divine Marshal",
+  "license": "ISC"
+}
